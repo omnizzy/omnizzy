@@ -19,7 +19,7 @@
 
 - 📫 How to reach me:  
   **📧 Email:** nathanadebesin@gmail.com  
-  **🔗 LinkedIn:** [https://www.linkedin.com/in/nathaniel-adebesin-369586aa](https://www.linkedin.com/in/nathaniel-adebesin-369586aa)
+  **🔗 LinkedIn:** [https://www.linkedin.com/in/nathan-adebesin-369586aa](https://www.linkedin.com/in/nathan-adebesin-369586aa)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
